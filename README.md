@@ -99,7 +99,7 @@
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=0xm3d&bg_color=0d0221&color=05d9e8&line=ff2a6d&point=f9f871&area=true&area_color=d300c5&hide_border=true&custom_title=0xm3d%20%2F%2F%20contribution%20signal" width="100%" alt="contribution graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xm3d&theme=radical" width="100%" alt="contribution graph" />
 
 <br/>
 
