@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" role="img" aria-label="Character profile card for 0xm3d">
+<defs>
+  
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="8" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0a0016"/><stop offset="1" stop-color="#1a0933"/>
+  </linearGradient>
+  <linearGradient id="psun" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f9f871"/><stop offset="0.55" stop-color="#ff2a6d"/><stop offset="1" stop-color="#d300c5"/>
+  </linearGradient>
+  <clipPath id="portrait"><rect x="40" y="70" width="230" height="300"/></clipPath>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity="0.22"/></pattern>
+  <style>
+    .mono { font-family: 'Share Tech Mono','JetBrains Mono',Consolas,'Courier New',monospace; }
+    .jp { font-family: 'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Yu Gothic','Meiryo',sans-serif; font-weight: 700; }
+    .blink { animation: blink 1.4s steps(2) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .dash { stroke-dasharray: 8 6; animation: dash 1.2s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -28; } }
+  </style>
+</defs>
+<path d="M 0 18 L 18 0 L 982 0 L 1000 18 L 1000 422 L 982 440 L 18 440 L 0 422 Z" fill="url(#bg)"/>
+<path d="M 0 18 L 18 0 L 982 0 L 1000 18 L 1000 422 L 982 440 L 18 440 L 0 422 Z" fill="none" stroke="#05d9e8" stroke-width="2" filter="url(#glow)"/>
+
+<rect x="0" y="22" width="1000" height="2" fill="#ff2a6d" opacity="0.4"/>
+<text x="40" y="48" class="mono" font-size="16" fill="#05d9e8" letter-spacing="3">CHARACTER PROFILE <tspan fill="#ff2a6d">//</tspan> <tspan class="jp" font-size="15">キャラクター</tspan></text>
+<text x="960" y="48" class="mono" font-size="13" fill="#ff2a6d" text-anchor="end"><tspan class="blink">●</tspan> PLAYER 01 · ONLINE</text>
+
+<!-- portrait -->
+<g clip-path="url(#portrait)">
+  <rect x="40" y="70" width="230" height="300" fill="#0d0221"/>
+  <circle cx="155" cy="200" r="88" fill="url(#psun)"/>
+  <rect x="40" y="215" width="230" height="2.0" fill="#0d0221"/><rect x="40" y="229" width="230" height="3.3" fill="#0d0221"/><rect x="40" y="245" width="230" height="4.6" fill="#0d0221"/><rect x="40" y="263" width="230" height="5.9" fill="#0d0221"/><rect x="40" y="283" width="230" height="7.2" fill="#0d0221"/><rect x="40" y="305" width="230" height="8.5" fill="#0d0221"/><rect x="40" y="329" width="230" height="9.8" fill="#0d0221"/>
+  <g transform="translate(155 165) scale(0.78)">
+  <g transform="scale(1.0)">
+    <path d="M -34 82 C -90 72 -150 96 -215 70 C -175 102 -105 108 -30 96 Z" fill="#ff2a6d" opacity="0.95" filter="url(#glow)">
+      <animate attributeName="d" dur="2.4s" repeatCount="indefinite"
+        values="M -34 82 C -90 72 -150 96 -215 70 C -175 102 -105 108 -30 96 Z;M -34 82 C -95 88 -150 70 -220 88 C -170 112 -100 104 -30 96 Z;M -34 82 C -90 72 -150 96 -215 70 C -175 102 -105 108 -30 96 Z"/>
+    </path>
+    <path d="M -38 62 C -44 22 -26 0 0 -2 C 26 0 44 22 38 62 L 46 80 C 82 90 98 104 102 134 L 116 300 L -116 300 L -102 134 C -98 104 -82 90 -46 80 Z" fill="#07000f"/>
+    <path d="M -38 62 C -44 22 -26 0 0 -2 C 26 0 44 22 38 62 L 46 80 C 82 90 98 104 102 134 L 116 300 L -116 300 L -102 134 C -98 104 -82 90 -46 80 Z" fill="none" stroke="#ff2a6d" stroke-width="2" opacity="0.85" filter="url(#glow)"/>
+    <path d="M -26 66 C -30 34 -16 16 0 15 C 16 16 30 34 26 66 C 14 74 -14 74 -26 66 Z" fill="#020005"/>
+    <path d="M -40 150 L -12 150 M 40 150 L 12 150 M 0 104 L 0 210" stroke="#05d9e8"
+      stroke-width="1.5" opacity="0.5"/>
+    <g id="eyes2" filter="url(#glow)">
+      <rect x="-19" y="42" width="13" height="4" rx="2" fill="#05d9e8"/>
+      <rect x="6" y="42" width="13" height="4" rx="2" fill="#05d9e8"/>
+      <animate attributeName="opacity" dur="5s" repeatCount="indefinite"
+        values="1;1;0.05;1;1" keyTimes="0;0.9;0.93;0.96;1"/>
+    </g>
+  </g></g>
+</g>
+<rect x="40" y="70" width="230" height="300" fill="url(#scan)"/>
+<rect x="40" y="70" width="230" height="300" fill="none" stroke="#ff2a6d" stroke-width="2" class="dash"/>
+<text x="155" y="398" class="mono" font-size="13" fill="#05d9e8" text-anchor="middle" letter-spacing="2">RANK: ROOKIE → RISING</text>
+
+<text x="310" y="110" class="mono" font-size="15" fill="#ff2a6d">NAME</text><text x="400" y="110" class="mono" font-size="17" fill="#f2eaff">Mohamed BOUHADI</text>
+<text x="310" y="140" class="mono" font-size="15" fill="#ff2a6d">ALIAS</text><text x="400" y="140" class="mono" font-size="17" fill="#f2eaff">0xm3d</text>
+<text x="310" y="170" class="mono" font-size="15" fill="#ff2a6d">CLASS</text><text x="400" y="170" class="mono" font-size="17" fill="#f2eaff">Web Dev · in training</text>
+<text x="310" y="200" class="mono" font-size="15" fill="#ff2a6d">GUILD</text><text x="400" y="200" class="mono" font-size="17" fill="#f2eaff">YouCode Nador</text>
+<text x="310" y="230" class="mono" font-size="15" fill="#ff2a6d">REGION</text><text x="400" y="230" class="mono" font-size="17" fill="#f2eaff">Morocco</text>
+<text x="310" y="260" class="mono" font-size="15" fill="#ff2a6d">QUEST</text><text x="400" y="260" class="mono" font-size="17" fill="#f2eaff">▸ Full stack internship</text>
+<line x1="310" y1="290" x2="660" y2="290" stroke="#3d0f5c"/>
+<text x="310" y="318" class="mono" font-size="14" fill="#f9f871">⚡ SPECIAL MOVE</text>
+<text x="310" y="344" class="mono" font-size="15" fill="#f2eaff">Ships one real-world client brief</text>
+<text x="310" y="366" class="mono" font-size="15" fill="#f2eaff">every week: backlog → Figma → deploy.</text>
+
+<line x1="680" y1="80" x2="680" y2="380" stroke="#3d0f5c"/>
+<text x="700" y="84" class="mono" font-size="13" fill="#ff2a6d" letter-spacing="2">POWER LEVELS <tspan fill="#8a78b8">(self-rated)</tspan></text>
+
+  <text x="700" y="110" class="mono" font-size="13" fill="#c9b6ff">HTML / CSS</text>
+  <text x="960" y="110" class="mono" font-size="13" fill="#05d9e8" text-anchor="end">LV.85</text>
+  <rect x="700" y="117" width="260" height="10" fill="#1a0933" stroke="#3d0f5c"/>
+  <rect x="700" y="117" width="0" height="10" fill="#05d9e8" filter="url(#glow)">
+    <animate attributeName="width" from="0" to="187" dur="1.4s" begin="0.3s" fill="freeze"
+      calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+  </rect>
+<line x1="726" y1="117" x2="726" y2="127" stroke="#0d0221" stroke-width="2"/><line x1="752" y1="117" x2="752" y2="127" stroke="#0d0221" stroke-width="2"/><line x1="778" y1="117" x2="778" y2="127" stroke="#0d0221" stroke-width="2"/><line x1="804" y1="117" x2="804" y2="127" stroke="#0d0221" stroke-width="2"/><line x1="830" y1="117" x2="830" y2="127" stroke="#0d0221" stroke-width="2"/><line x1="856" y1="117" x2="856" y2="127" stroke="#0d0221" stroke-width="2"/><line x1="882" y1="117" x2="882" y2="127" stroke="#0d0221" stroke-width="2"/><line x1="908" y1="117" x2="908" y2="127" stroke="#0d0221" stroke-width="2"/><line x1="934" y1="117" x2="934" y2="127" stroke="#0d0221" stroke-width="2"/>
+
+  <text x="700" y="148" class="mono" font-size="13" fill="#c9b6ff">JAVASCRIPT</text>
+  <text x="960" y="148" class="mono" font-size="13" fill="#05d9e8" text-anchor="end">LV.75</text>
+  <rect x="700" y="155" width="260" height="10" fill="#1a0933" stroke="#3d0f5c"/>
+  <rect x="700" y="155" width="0" height="10" fill="#05d9e8" filter="url(#glow)">
+    <animate attributeName="width" from="0" to="165" dur="1.4s" begin="0.5s" fill="freeze"
+      calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+  </rect>
+<line x1="726" y1="155" x2="726" y2="165" stroke="#0d0221" stroke-width="2"/><line x1="752" y1="155" x2="752" y2="165" stroke="#0d0221" stroke-width="2"/><line x1="778" y1="155" x2="778" y2="165" stroke="#0d0221" stroke-width="2"/><line x1="804" y1="155" x2="804" y2="165" stroke="#0d0221" stroke-width="2"/><line x1="830" y1="155" x2="830" y2="165" stroke="#0d0221" stroke-width="2"/><line x1="856" y1="155" x2="856" y2="165" stroke="#0d0221" stroke-width="2"/><line x1="882" y1="155" x2="882" y2="165" stroke="#0d0221" stroke-width="2"/><line x1="908" y1="155" x2="908" y2="165" stroke="#0d0221" stroke-width="2"/><line x1="934" y1="155" x2="934" y2="165" stroke="#0d0221" stroke-width="2"/>
+
+  <text x="700" y="186" class="mono" font-size="13" fill="#c9b6ff">TAILWIND</text>
+  <text x="960" y="186" class="mono" font-size="13" fill="#05d9e8" text-anchor="end">LV.75</text>
+  <rect x="700" y="193" width="260" height="10" fill="#1a0933" stroke="#3d0f5c"/>
+  <rect x="700" y="193" width="0" height="10" fill="#05d9e8" filter="url(#glow)">
+    <animate attributeName="width" from="0" to="165" dur="1.4s" begin="0.7s" fill="freeze"
+      calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+  </rect>
+<line x1="726" y1="193" x2="726" y2="203" stroke="#0d0221" stroke-width="2"/><line x1="752" y1="193" x2="752" y2="203" stroke="#0d0221" stroke-width="2"/><line x1="778" y1="193" x2="778" y2="203" stroke="#0d0221" stroke-width="2"/><line x1="804" y1="193" x2="804" y2="203" stroke="#0d0221" stroke-width="2"/><line x1="830" y1="193" x2="830" y2="203" stroke="#0d0221" stroke-width="2"/><line x1="856" y1="193" x2="856" y2="203" stroke="#0d0221" stroke-width="2"/><line x1="882" y1="193" x2="882" y2="203" stroke="#0d0221" stroke-width="2"/><line x1="908" y1="193" x2="908" y2="203" stroke="#0d0221" stroke-width="2"/><line x1="934" y1="193" x2="934" y2="203" stroke="#0d0221" stroke-width="2"/>
+
+  <text x="700" y="224" class="mono" font-size="13" fill="#c9b6ff">FIGMA</text>
+  <text x="960" y="224" class="mono" font-size="13" fill="#d300c5" text-anchor="end">LV.60</text>
+  <rect x="700" y="231" width="260" height="10" fill="#1a0933" stroke="#3d0f5c"/>
+  <rect x="700" y="231" width="0" height="10" fill="#d300c5" filter="url(#glow)">
+    <animate attributeName="width" from="0" to="132" dur="1.4s" begin="0.9s" fill="freeze"
+      calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+  </rect>
+<line x1="726" y1="231" x2="726" y2="241" stroke="#0d0221" stroke-width="2"/><line x1="752" y1="231" x2="752" y2="241" stroke="#0d0221" stroke-width="2"/><line x1="778" y1="231" x2="778" y2="241" stroke="#0d0221" stroke-width="2"/><line x1="804" y1="231" x2="804" y2="241" stroke="#0d0221" stroke-width="2"/><line x1="830" y1="231" x2="830" y2="241" stroke="#0d0221" stroke-width="2"/><line x1="856" y1="231" x2="856" y2="241" stroke="#0d0221" stroke-width="2"/><line x1="882" y1="231" x2="882" y2="241" stroke="#0d0221" stroke-width="2"/><line x1="908" y1="231" x2="908" y2="241" stroke="#0d0221" stroke-width="2"/><line x1="934" y1="231" x2="934" y2="241" stroke="#0d0221" stroke-width="2"/>
+
+  <text x="700" y="262" class="mono" font-size="13" fill="#c9b6ff">NODE · EXPRESS</text>
+  <text x="960" y="262" class="mono" font-size="13" fill="#ff2a6d" text-anchor="end">LV.40</text>
+  <rect x="700" y="269" width="260" height="10" fill="#1a0933" stroke="#3d0f5c"/>
+  <rect x="700" y="269" width="0" height="10" fill="#ff2a6d" filter="url(#glow)">
+    <animate attributeName="width" from="0" to="88" dur="1.4s" begin="1.1s" fill="freeze"
+      calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+  </rect>
+<line x1="726" y1="269" x2="726" y2="279" stroke="#0d0221" stroke-width="2"/><line x1="752" y1="269" x2="752" y2="279" stroke="#0d0221" stroke-width="2"/><line x1="778" y1="269" x2="778" y2="279" stroke="#0d0221" stroke-width="2"/><line x1="804" y1="269" x2="804" y2="279" stroke="#0d0221" stroke-width="2"/><line x1="830" y1="269" x2="830" y2="279" stroke="#0d0221" stroke-width="2"/><line x1="856" y1="269" x2="856" y2="279" stroke="#0d0221" stroke-width="2"/><line x1="882" y1="269" x2="882" y2="279" stroke="#0d0221" stroke-width="2"/><line x1="908" y1="269" x2="908" y2="279" stroke="#0d0221" stroke-width="2"/><line x1="934" y1="269" x2="934" y2="279" stroke="#0d0221" stroke-width="2"/>
+<text x="700" y="318" class="mono" font-size="12" fill="#ff2a6d"><tspan class="blink">▲</tspan> NODE · EXPRESS: LEVELING UP NOW</text>
+<text x="700" y="366" class="jp" font-size="15" fill="#05d9e8" opacity="0.8">止まらない。<tspan class="mono" font-size="12" fill="#8a78b8"> (unstoppable)</tspan></text>
+<rect width="1000" height="440" fill="url(#scan)" opacity="0.6"/>
+</svg>

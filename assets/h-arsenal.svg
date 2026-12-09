@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 74" width="1000" height="74" role="img" aria-label="ARSENAL">
+<defs>
+  
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="8" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="line" x1="0" x2="1">
+    <stop offset="0" stop-color="#ff2a6d"/><stop offset="0.5" stop-color="#d300c5"/><stop offset="1" stop-color="#05d9e8" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" x2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <style>
+    .mono { font-family: 'Share Tech Mono','JetBrains Mono',Consolas,'Courier New',monospace; }
+    .disp { font-family: 'Orbitron','Arial Black','Segoe UI Black',Impact,sans-serif; font-weight: 900; }
+    .jp { font-family: 'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Yu Gothic','Meiryo',sans-serif; font-weight: 700; }
+    .shine { animation: shine 3.5s ease-in-out infinite; }
+    @keyframes shine { from { transform: translateX(-140px); } to { transform: translateX(1000px); } }
+    .blink { animation: blink 1.2s steps(2) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+</defs>
+<polygon points="4,12 70,12 82,24 82,58 16,58 4,46" fill="none" stroke="#05d9e8" stroke-width="2" filter="url(#glow)"/>
+<text x="43" y="45" class="disp" font-size="24" fill="#05d9e8" text-anchor="middle">02</text>
+<text x="104" y="44" class="disp" font-size="30" fill="#fdf7ff" letter-spacing="3" filter="url(#glow)">ARSENAL</text>
+<text x="994" y="40" class="jp" font-size="22" fill="#ff2a6d" text-anchor="end" filter="url(#glow)">武器庫</text>
+<rect x="104" y="58" width="890" height="3" fill="url(#line)"/>
+<rect class="shine" x="104" y="57" width="120" height="5" fill="url(#shine)"/>
+<rect x="986" y="52" width="8" height="12" fill="#ff2a6d" class="blink"/>
+</svg>
